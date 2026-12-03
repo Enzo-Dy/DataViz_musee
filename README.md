@@ -33,3 +33,6 @@ Règle 23 – Choix des classes : les tranches de fréquentation ont des seuils 
 Règle 24 – Couleurs cohérentes : bleu = entrées payantes, rose = entrées gratuites, orange = élément mis en avant (Île-de-France, courbe d'indice, part des visiteurs), gris = le reste.
 
 Règle 25 – Référence zéro : ligne de 0 sur l'évolution du nombre d'entrées par territoire, ligne de 100 sur l'indice des entrées ; vert = hausse, rouge = baisse.
+
+
+###Veuillez trouver le lien pour accéder au l'application: https://dedrymarc.shinyapps.io/MuseesFR/
